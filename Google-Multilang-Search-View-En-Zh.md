@@ -21,3 +21,7 @@ For Example you search "Betaine hydrochloride", You will search both in English 
 
 - [google multilang search view en/zh]( https://greasyfork.org/en/scripts/447057-google-multilang-search-view-en-zh )
 - [做了个自动中英双语搜索的用户脚本，喜欢这种学习方式的可以尝试一下 :D [google multilang search view en/zh] - V2EX]( https://www.v2ex.com/t/862322#reply5 )
+
+## Contribute/贡献
+
+提出改进建议/想法，或者帮我完善这份文档。
